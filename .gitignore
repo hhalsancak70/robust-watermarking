@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset (large files — download separately)
+data/kodak/
+
+# Generated results (reproducible — not tracked)
+results/tables/
+results/figures/
+results/images/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
