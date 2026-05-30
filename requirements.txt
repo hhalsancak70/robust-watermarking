@@ -1,0 +1,9 @@
+numpy
+opencv-python
+pillow
+PyWavelets
+scikit-image
+pandas
+matplotlib
+tqdm
+scipy
