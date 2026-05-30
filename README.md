@@ -319,7 +319,7 @@ If you use this code or framework in academic work, please cite accordingly:
 ```bibtex
 @misc{robust-watermarking-2026,
   title  = {Robust Image Watermarking with Perceptual Masking},
-  author = {Hasan Halil Alsancak},
+  author = {Hüseyin Alsancak},
   year   = {2026},
   url    = {https://github.com/hhalsancak70/robust-watermarking}
 }
